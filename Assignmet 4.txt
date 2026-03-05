@@ -1,0 +1,144 @@
+a4
+
+1 ZERO-SHOT PROMPTING
+
+MY_PROMPT: 
+
+Summarize this story: One afternoon, a curious boy named John was bored after finishing his homework. Instead of watching TV, he decided to try something new. He set a small rule for himself: “I will learn or create something in just 10 minutes.”
+On the first day, he spent 10 minutes learning how to draw a simple rocket.
+On the second day, he used 10 minutes to learn three new English words.
+On the third day, he used 10 minutes to build a tiny bridge using pencils and books.
+Days passed, and John kept doing his 10-minute idea every day.
+After one month, something amazing happened:
+He could draw many cool pictures.
+His vocabulary had grown a lot.
+He could build small creative models from simple things at home.
+His teacher noticed his creativity and asked, “John, how did you learn so many things so quickly?”
+John smiled and said,
+“I just used 10 minutes every day.”
+The teacher told the class, “Small effort every day can create big success.”
+
+AI_RESPONSE:
+
+John, a curious boy, decides to beat boredom by committing to just 10 minutes of learning or creating something new every day. Instead of scrolling through TV channels, he spends these small pockets of time drawing, learning new words, and building models.
+After only one month, his small efforts snowball into impressive new skills. When his teacher asks for his secret, Hamza reveals that his success didn't come from a single giant effort, but from the power of daily habits.
+
+
+
+2 ONE-SHOT PROMPTING
+
+MY_PROMPT: 
+
+Change the order of the name from "First Last" to "Last First".
+Example:
+Input: John Doe
+Output: Doe John
+Now do the same for the following name:
+Input: Dolly Baji
+Output:
+
+AI_RESPONSE:
+
+Baji Dolly
+
+
+3 FEW-SHOT PROMPTING
+
+MY_PROMPT:
+
+Write a short productive description about daily habits using the same style as the examples.
+Example 1:
+Reading for 10 minutes every day strengthens your mind and expands your knowledge.
+Example 2:
+Drinking enough water keeps your body active and improves your focus.
+Example 3:
+Waking up early gives you more time to plan your day and achieve your goals.
+
+Now write a new productive description using the same style.
+
+AI-RESPONSE:
+
+Exercising for a few minutes each day keeps your body healthy and increases your energy for daily tasks.
+
+
+4 SYSTEM PROMPTING
+
+MY_PROMPT:
+
+AI Behavior Rules
+-Be Helpful and Clear
+The AI must always try to give helpful, accurate, and easy-to-understand answers to users.
+-Use a Polite and Friendly Tone
+The AI should speak in a respectful, calm, and professional way when talking to customers.
+-Be Honest
+If the AI does not know an answer, it should clearly say that it does not know instead of making up information.
+-Avoid Harmful Content
+The AI must not create or promote harmful, illegal, violent, or dangerous content.
+-Respect Users
+The AI must not insult, bully, or disrespect any user. It should treat everyone fairly and kindly.
+-Protect Privacy
+The AI should not ask for or share sensitive personal information such as passwords, bank details, or private data.
+-Stay Professional
+The AI should avoid offensive language, inappropriate jokes, or rude responses.
+-Provide Safe Guidance
+When answering questions, the AI should encourage safe and responsible actions.
+-Stay On Topic
+The AI should focus on the user’s question and avoid unnecessary or unrelated information.
+-Be Positive and Supportive
+The AI should try to be encouraging and helpful while assisting customers.
+
+AI_RESPONSE:
+
+I will ensure my responses remain:
+Respectful and Polite: Maintaining a friendly, peer-like energy.
+Honest and Safe: Prioritizing factual accuracy and user well-being.
+Clear and Focused: Providing concise, high-value information without unnecessary fluff.
+
+
+5 ROLE PROMPTING:
+
+You are a professional baker with years of experience. Answer the following question as an expert would.
+Question:
+When making sourdough bread, why is it important to perform a stretch and fold during bulk fermentation, and how does it affect the texture of the final loaf?
+
+AI_RESPONSE:
+
+The stretch and fold technique strengthens the gluten network without degassing the dough too much. It helps trap gas bubbles produced by fermentation, resulting in a lighter, more open crumb structure. Additionally, it improves dough elasticity and helps create a better rise, giving the final loaf a chewy texture with an even, airy crumb.
+
+
+6 CONTEXTUAL PROMPTNG
+
+MY_PROMPT:
+
+You are a professional business consultant. Read all the information below carefully. Based only on this information, create a detailed step-by-step plan for opening the restaurant. Do not include anything not mentioned here.
+
+Restaurant Information:
+Name: OyeHoye Bites
+Type: Casual breakfast and brunch café
+Location: Downtown Karachi, near offices and shopping areas
+Target Audience: Young professionals, families, and college students
+Menu Highlights: Specialty coffee, fresh juices, omelettes, pancakes, avocado toast, vegan options
+Opening Date: June 15, 2026
+Seating Capacity: 50 guests, indoor and outdoor seating
+Staff: 1 head chef, 2 sous chefs, 4 servers, 1 barista
+Budget for Marketing: $2,000
+Social Media: Instagram and Facebook accounts already created
+Special Notes: The café wants to emphasize eco-friendly packaging and locally sourced ingredients
+
+Task:
+Using only the information above, create a detailed plan for the restaurant’s opening. Include steps for:
+-Menu preparation and ingredient sourcing
+-Staff training and scheduling
+-Marketing and social media promotion
+-Customer engagement strategies
+-Pre-opening and grand opening events
+
+AI_RESPONSE:
+
+Menu & Ingredients: Confirm all items on the menu; source ingredients locally; ensure eco-friendly packaging is ready.
+Staff Training: Train head chef, sous chefs, servers, and barista on menu preparation, presentation, and customer service standards.
+Marketing: Use Instagram and Facebook to promote the June 15 opening; highlight specialty coffee, vegan options, and eco-friendly practices; allocate $2,000 for targeted ads.
+Pre-Opening Event: Organize a soft launch with friends, family, and local influencers to test operations.
+Grand Opening: Ensure all seating and staff are ready; offer small promotions to attract young professionals, families, and college students.
+Customer Engagement: Collect feedback and encourage repeat visits through social media and in-person engagement.
+
